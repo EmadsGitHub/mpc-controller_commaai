@@ -1,0 +1,90 @@
+
+MODEL COMPARISON REPORT
+======================
+
+Test Overview:
+- Total test scenarios: 450
+- Input features: roll_lataccel, v_ego, a_ego, steering, current_lataccel
+- Models compared: TinyPhysics (ground truth) vs Simplified Plant Model
+
+STATISTICAL METRICS:
+-------------------
+R² Score:           0.9918
+Mean Absolute Error (MAE):     0.0249
+Root Mean Square Error (RMSE): 0.0341
+Mean Absolute Percentage Error: 70.45%
+Maximum Error:      0.1225
+Mean Error:         0.0249
+Error Std Dev:      0.0233
+
+INTERPRETATION:
+--------------
+R² Score: 0.9918
+EXCELLENT (>0.95)
+
+Mean Absolute Error: 0.0249
+EXCELLENT (<0.1)
+
+Maximum Error: 0.1225
+ACCEPTABLE (<1.0)
+
+DATA RANGES:
+-----------
+TinyPhysics predictions: [-1.774, 1.676]
+Simplified predictions:  [-1.842, 1.671]
+Errors:                  [0.000, 0.122]
+
+INPUT FEATURE RANGES:
+--------------------
+roll_lataccel: [-0.734, 0.776]
+v_ego:         [0.0, 36.7]
+a_ego:         [-1.388, 1.822]
+steering:      [-0.782, 0.876]
+current_lataccel: [-1.855, 1.667]
+
+RECOMMENDATIONS:
+---------------
+
+EXCELLENT MODEL ACCURACY:
+- Simplified model closely matches TinyPhysics
+- MPC should work well with this model
+- Current MPC issues likely due to other factors (optimization, bounds, etc.)
+
+
+DATA SOURCE:
+-----------
+- Used REAL CSV data from 50 different trajectory files
+- Total test points: 450
+- This provides realistic evaluation using actual driving scenarios
+
+FILES GENERATED:
+---------------
+- predictions_scatter.png: Scatter plot of predictions
+- error_distribution.png: Histogram of errors
+- residuals.png: Residual analysis plot
+- error_vs_inputs.png: Error patterns by input features
+- error_by_steering.png: Error distribution by steering range
+- comparison_data.csv: Raw comparison data (includes source file info)
+- model_comparison_report.txt: This report
+
+NEXT STEPS:
+----------
+1. Review the scatter plot to see overall model fit
+2. Check residual plot for systematic biases
+3. Examine error_vs_inputs.png to identify problematic input ranges
+4. If model accuracy is poor, regenerate with more/better training data
+5. If model accuracy is good, debug MPC optimization parameters
+
+DEBUGGING YOUR MPC:
+------------------
+If model accuracy is GOOD (R² > 0.90, MAE < 0.2):
+- The simplified model is not the problem
+- Check MPC optimization bounds, convergence, warm start
+- Verify cost function implementation
+- Check if optimizer is actually finding different solutions
+
+If model accuracy is POOR (R² < 0.80, MAE > 0.5):
+- This explains why changing weights doesn't help
+- MPC is optimizing against wrong predictions
+- Regenerate simplified model with more training data
+- Consider polynomial features or neural network surrogate

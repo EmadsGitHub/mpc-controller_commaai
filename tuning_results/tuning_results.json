@@ -1,0 +1,926 @@
+[
+  {
+    "trial": 1,
+    "attempt": 1,
+    "params": {
+      "Q": 541.1,
+      "R": 769.0,
+      "jerk_weight": 215.2,
+      "horizon": 14,
+      "max_iterations": 100
+    },
+    "metrics": {
+      "total_cost": 506.1,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 89.72793698310852
+    },
+    "strategy": "baseline",
+    "timestamp": 1768569677.6094062
+  },
+  {
+    "trial": 2,
+    "attempt": 2,
+    "params": {
+      "Q": 682.3153641734763,
+      "R": 840.3018054642838,
+      "jerk_weight": 285.77103733547136,
+      "horizon": 13,
+      "max_iterations": 111
+    },
+    "metrics": {
+      "total_cost": 546.3,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 80.26382970809937
+    },
+    "strategy": "baseline",
+    "timestamp": 1768569757.8769133
+  },
+  {
+    "trial": 3,
+    "attempt": 3,
+    "params": {
+      "Q": 542.3834288391795,
+      "R": 686.5770854593819,
+      "jerk_weight": 206.12962716601282,
+      "horizon": 15,
+      "max_iterations": 99
+    },
+    "metrics": {
+      "total_cost": 858.3,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 103.42945337295532
+    },
+    "strategy": "baseline",
+    "timestamp": 1768569861.3063667
+  },
+  {
+    "trial": 4,
+    "attempt": 4,
+    "params": {
+      "Q": 548.431515636655,
+      "R": 953.2055956874965,
+      "jerk_weight": 289.3664387855291,
+      "horizon": 15,
+      "max_iterations": 86
+    },
+    "metrics": {
+      "total_cost": 582.8,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 95.53718876838684
+    },
+    "strategy": "baseline",
+    "timestamp": 1768569956.8485944
+  },
+  {
+    "trial": 5,
+    "attempt": 5,
+    "params": {
+      "Q": 367.2205628575213,
+      "R": 876.2695233409659,
+      "jerk_weight": 241.1307781764352,
+      "horizon": 14,
+      "max_iterations": 90
+    },
+    "metrics": {
+      "total_cost": 819.0,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 79.21997952461243
+    },
+    "strategy": "baseline",
+    "timestamp": 1768570036.0710952
+  },
+  {
+    "trial": 6,
+    "attempt": 6,
+    "params": {
+      "Q": 348.25859044145994,
+      "R": 11.623074400314854,
+      "jerk_weight": 11.716606648653505,
+      "horizon": 8,
+      "max_iterations": 61
+    },
+    "metrics": {
+      "total_cost": 4191.0,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 57.052913188934326
+    },
+    "strategy": "bayesian",
+    "timestamp": 1768570093.143231
+  },
+  {
+    "trial": 7,
+    "attempt": 7,
+    "params": {
+      "Q": 944.2304270705931,
+      "R": 2072.4057297039544,
+      "jerk_weight": 180.8310975218606,
+      "horizon": 9,
+      "max_iterations": 86
+    },
+    "metrics": {
+      "total_cost": 723.0,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 42.31408333778381
+    },
+    "strategy": "bayesian",
+    "timestamp": 1768570135.4613168
+  },
+  {
+    "trial": 8,
+    "attempt": 9,
+    "params": {
+      "Q": 541.4406177439758,
+      "R": 791.0239224202242,
+      "jerk_weight": 224.961558512877,
+      "horizon": 15,
+      "max_iterations": 100
+    },
+    "metrics": {
+      "total_cost": 513.2,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 101.61156105995178
+    },
+    "strategy": "bayesian",
+    "timestamp": 1768570357.111982
+  },
+  {
+    "trial": 9,
+    "attempt": 10,
+    "params": {
+      "Q": 536.5914275380604,
+      "R": 755.4923907661687,
+      "jerk_weight": 204.1021189408457,
+      "horizon": 14,
+      "max_iterations": 109
+    },
+    "metrics": {
+      "total_cost": 521.0,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 88.82729768753052
+    },
+    "strategy": "bayesian",
+    "timestamp": 1768570446.7510598
+  },
+  {
+    "trial": 10,
+    "attempt": 11,
+    "params": {
+      "Q": 555.0577786728237,
+      "R": 770.8346593767802,
+      "jerk_weight": 234.97762369507288,
+      "horizon": 13,
+      "max_iterations": 90
+    },
+    "metrics": {
+      "total_cost": 526.9,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 77.76071310043335
+    },
+    "strategy": "bayesian",
+    "timestamp": 1768570524.5117729
+  },
+  {
+    "trial": 11,
+    "attempt": 12,
+    "params": {
+      "Q": 532.6595493083319,
+      "R": 769.8646514371603,
+      "jerk_weight": 206.5652239341373,
+      "horizon": 15,
+      "max_iterations": 95
+    },
+    "metrics": {
+      "total_cost": 507.7,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 100.83279347419739
+    },
+    "strategy": "bayesian",
+    "timestamp": 1768570625.3445663
+  },
+  {
+    "trial": 12,
+    "attempt": 13,
+    "params": {
+      "Q": 498.83371872795504,
+      "R": 724.6474186019121,
+      "jerk_weight": 220.20047082903855,
+      "horizon": 15,
+      "max_iterations": 101
+    },
+    "metrics": {
+      "total_cost": 514.1,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 102.41398668289185
+    },
+    "strategy": "bayesian",
+    "timestamp": 1768570730.4944003
+  },
+  {
+    "trial": 13,
+    "attempt": 14,
+    "params": {
+      "Q": 534.3815770940887,
+      "R": 741.9219918984522,
+      "jerk_weight": 217.85228327155562,
+      "horizon": 13,
+      "max_iterations": 110
+    },
+    "metrics": {
+      "total_cost": 526.9,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 75.66157913208008
+    },
+    "strategy": "bayesian",
+    "timestamp": 1768570806.1621337
+  },
+  {
+    "trial": 14,
+    "attempt": 15,
+    "params": {
+      "Q": 498.5031846456236,
+      "R": 802.0845904349698,
+      "jerk_weight": 214.79181455182263,
+      "horizon": 15,
+      "max_iterations": 94
+    },
+    "metrics": {
+      "total_cost": 563.0,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 98.52536225318909
+    },
+    "strategy": "bayesian",
+    "timestamp": 1768570904.6996522
+  },
+  {
+    "trial": 15,
+    "attempt": 16,
+    "params": {
+      "Q": 571.5025747840477,
+      "R": 772.0283020617738,
+      "jerk_weight": 218.99197677143016,
+      "horizon": 13,
+      "max_iterations": 94
+    },
+    "metrics": {
+      "total_cost": 508.8,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 78.70147824287415
+    },
+    "strategy": "bayesian",
+    "timestamp": 1768570987.077444
+  },
+  {
+    "trial": 16,
+    "attempt": 17,
+    "params": {
+      "Q": 515.4120954173408,
+      "R": 693.0746820882886,
+      "jerk_weight": 211.07545073867146,
+      "horizon": 15,
+      "max_iterations": 99
+    },
+    "metrics": {
+      "total_cost": 990.2,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 108.47110342979431
+    },
+    "strategy": "bayesian",
+    "timestamp": 1768571095.5537605
+  },
+  {
+    "trial": 17,
+    "attempt": 18,
+    "params": {
+      "Q": 542.1262563000364,
+      "R": 747.1024251013022,
+      "jerk_weight": 203.44693529709076,
+      "horizon": 14,
+      "max_iterations": 98
+    },
+    "metrics": {
+      "total_cost": 518.8,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 88.80989813804626
+    },
+    "strategy": "bayesian",
+    "timestamp": 1768571184.3687027
+  },
+  {
+    "trial": 18,
+    "attempt": 19,
+    "params": {
+      "Q": 484.94156218182513,
+      "R": 811.6888292487929,
+      "jerk_weight": 220.76946878054332,
+      "horizon": 14,
+      "max_iterations": 109
+    },
+    "metrics": {
+      "total_cost": 591.4,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 83.1292130947113
+    },
+    "strategy": "bayesian",
+    "timestamp": 1768571273.5876577
+  },
+  {
+    "trial": 19,
+    "attempt": 20,
+    "params": {
+      "Q": 559.3488322058128,
+      "R": 769.768307576843,
+      "jerk_weight": 226.07869355334807,
+      "horizon": 13,
+      "max_iterations": 102
+    },
+    "metrics": {
+      "total_cost": 534.7,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 77.85168027877808
+    },
+    "strategy": "bayesian",
+    "timestamp": 1768571351.444441
+  },
+  {
+    "trial": 20,
+    "attempt": 21,
+    "params": {
+      "Q": 461.27500790158524,
+      "R": 775.8670485983216,
+      "jerk_weight": 239.45979701642278,
+      "horizon": 15,
+      "max_iterations": 94
+    },
+    "metrics": {
+      "total_cost": 583.5,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 94.90423202514648
+    },
+    "strategy": "bayesian",
+    "timestamp": 1768571446.351925
+  },
+  {
+    "trial": 21,
+    "attempt": 22,
+    "params": {
+      "Q": 522.2312049765364,
+      "R": 753.6422149650334,
+      "jerk_weight": 222.21887394368235,
+      "horizon": 14,
+      "max_iterations": 105
+    },
+    "metrics": {
+      "total_cost": 531.0,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 85.55596590042114
+    },
+    "strategy": "bayesian",
+    "timestamp": 1768571541.3315732
+  },
+  {
+    "trial": 22,
+    "attempt": 23,
+    "params": {
+      "Q": 540.7309169747323,
+      "R": 748.9010038673623,
+      "jerk_weight": 211.1839032402676,
+      "horizon": 14,
+      "max_iterations": 100
+    },
+    "metrics": {
+      "total_cost": 527.2,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 90.91613578796387
+    },
+    "strategy": "bayesian",
+    "timestamp": 1768571632.2512133
+  },
+  {
+    "trial": 23,
+    "attempt": 24,
+    "params": {
+      "Q": 518.6214894458923,
+      "R": 748.5983425667364,
+      "jerk_weight": 225.38273259136488,
+      "horizon": 15,
+      "max_iterations": 93
+    },
+    "metrics": {
+      "total_cost": 512.4,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 102.10675978660583
+    },
+    "strategy": "bayesian",
+    "timestamp": 1768571734.3614833
+  },
+  {
+    "trial": 24,
+    "attempt": 25,
+    "params": {
+      "Q": 552.0862894752961,
+      "R": 773.393538298624,
+      "jerk_weight": 213.24803527709642,
+      "horizon": 15,
+      "max_iterations": 97
+    },
+    "metrics": {
+      "total_cost": 533.2,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 101.77681469917297
+    },
+    "strategy": "bayesian",
+    "timestamp": 1768571850.2622695
+  },
+  {
+    "trial": 25,
+    "attempt": 26,
+    "params": {
+      "Q": 547.7879083556385,
+      "R": 780.9649474689384,
+      "jerk_weight": 220.57477056249135,
+      "horizon": 14,
+      "max_iterations": 105
+    },
+    "metrics": {
+      "total_cost": 499.4,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 88.09165525436401
+    },
+    "strategy": "bayesian",
+    "timestamp": 1768571938.3584447
+  },
+  {
+    "trial": 26,
+    "attempt": 27,
+    "params": {
+      "Q": 545.6333810253776,
+      "R": 712.9957439541919,
+      "jerk_weight": 223.1726068673234,
+      "horizon": 14,
+      "max_iterations": 106
+    },
+    "metrics": {
+      "total_cost": 525.2,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 89.10330557823181
+    },
+    "strategy": "bayesian",
+    "timestamp": 1768572027.4622877
+  },
+  {
+    "trial": 27,
+    "attempt": 28,
+    "params": {
+      "Q": 574.5051151163174,
+      "R": 837.7307116988707,
+      "jerk_weight": 212.9146818558702,
+      "horizon": 15,
+      "max_iterations": 106
+    },
+    "metrics": {
+      "total_cost": 511.8,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 101.73526954650879
+    },
+    "strategy": "bayesian",
+    "timestamp": 1768572149.913114
+  },
+  {
+    "trial": 28,
+    "attempt": 29,
+    "params": {
+      "Q": 535.9919982407384,
+      "R": 795.1432575813417,
+      "jerk_weight": 216.60329845726633,
+      "horizon": 15,
+      "max_iterations": 104
+    },
+    "metrics": {
+      "total_cost": 509.7,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 100.2899763584137
+    },
+    "strategy": "bayesian",
+    "timestamp": 1768572250.2056339
+  },
+  {
+    "trial": 29,
+    "attempt": 30,
+    "params": {
+      "Q": 547.4188151741175,
+      "R": 851.5110019807051,
+      "jerk_weight": 212.86621262769606,
+      "horizon": 14,
+      "max_iterations": 104
+    },
+    "metrics": {
+      "total_cost": 544.3,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 84.96112084388733
+    },
+    "strategy": "bayesian",
+    "timestamp": 1768572335.1708045
+  },
+  {
+    "trial": 30,
+    "attempt": 31,
+    "params": {
+      "Q": 555.6990669948832,
+      "R": 785.3383402136307,
+      "jerk_weight": 201.94550916266138,
+      "horizon": 14,
+      "max_iterations": 104
+    },
+    "metrics": {
+      "total_cost": 499.5,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 90.43531274795532
+    },
+    "strategy": "bayesian",
+    "timestamp": 1768572456.8110483
+  },
+  {
+    "trial": 31,
+    "attempt": 32,
+    "params": {
+      "Q": 527.9752431902917,
+      "R": 804.8232542148113,
+      "jerk_weight": 208.21601783627395,
+      "horizon": 15,
+      "max_iterations": 110
+    },
+    "metrics": {
+      "total_cost": 523.8,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 99.26079630851746
+    },
+    "strategy": "bayesian",
+    "timestamp": 1768572556.0771453
+  },
+  {
+    "trial": 32,
+    "attempt": 33,
+    "params": {
+      "Q": 581.7227820399061,
+      "R": 819.1269503393528,
+      "jerk_weight": 199.353569326372,
+      "horizon": 15,
+      "max_iterations": 103
+    },
+    "metrics": {
+      "total_cost": 521.9,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 103.16203594207764
+    },
+    "strategy": "bayesian",
+    "timestamp": 1768572659.242865
+  },
+  {
+    "trial": 33,
+    "attempt": 34,
+    "params": {
+      "Q": 557.4238756766028,
+      "R": 740.0279731115724,
+      "jerk_weight": 213.13689435305034,
+      "horizon": 15,
+      "max_iterations": 114
+    },
+    "metrics": {
+      "total_cost": 782.0,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 104.49321913719177
+    },
+    "strategy": "bayesian",
+    "timestamp": 1768572806.318082
+  },
+  {
+    "trial": 34,
+    "attempt": 35,
+    "params": {
+      "Q": 575.5856965448914,
+      "R": 788.0691322659435,
+      "jerk_weight": 216.0407643454603,
+      "horizon": 15,
+      "max_iterations": 97
+    },
+    "metrics": {
+      "total_cost": 529.4,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 102.69657015800476
+    },
+    "strategy": "bayesian",
+    "timestamp": 1768572909.0186586
+  },
+  {
+    "trial": 35,
+    "attempt": 36,
+    "params": {
+      "Q": 517.6006047891366,
+      "R": 778.50044472898,
+      "jerk_weight": 231.44574824244708,
+      "horizon": 14,
+      "max_iterations": 106
+    },
+    "metrics": {
+      "total_cost": 584.9,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 87.46785068511963
+    },
+    "strategy": "bayesian",
+    "timestamp": 1768572996.4905171
+  },
+  {
+    "trial": 36,
+    "attempt": 37,
+    "params": {
+      "Q": 538.0145475305729,
+      "R": 825.7413264542561,
+      "jerk_weight": 220.32359163947757,
+      "horizon": 15,
+      "max_iterations": 111
+    },
+    "metrics": {
+      "total_cost": 510.3,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 101.20144844055176
+    },
+    "strategy": "bayesian",
+    "timestamp": 1768573177.356586
+  },
+  {
+    "trial": 37,
+    "attempt": 38,
+    "params": {
+      "Q": 553.6183165474549,
+      "R": 736.6006248403346,
+      "jerk_weight": 233.79224033923077,
+      "horizon": 13,
+      "max_iterations": 107
+    },
+    "metrics": {
+      "total_cost": 528.2,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 81.01353359222412
+    },
+    "strategy": "bayesian",
+    "timestamp": 1768573258.3794148
+  },
+  {
+    "trial": 38,
+    "attempt": 39,
+    "params": {
+      "Q": 557.79520809404,
+      "R": 793.9790355482904,
+      "jerk_weight": 230.43647644463425,
+      "horizon": 15,
+      "max_iterations": 101
+    },
+    "metrics": {
+      "total_cost": 516.9,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 104.10064029693604
+    },
+    "strategy": "bayesian",
+    "timestamp": 1768573362.4840546
+  },
+  {
+    "trial": 39,
+    "attempt": 40,
+    "params": {
+      "Q": 562.7013875146487,
+      "R": 762.8452136605541,
+      "jerk_weight": 224.95894136578278,
+      "horizon": 13,
+      "max_iterations": 112
+    },
+    "metrics": {
+      "total_cost": 517.7,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 76.4215955734253
+    },
+    "strategy": "bayesian",
+    "timestamp": 1768573548.1052554
+  },
+  {
+    "trial": 40,
+    "attempt": 41,
+    "params": {
+      "Q": 589.2178424242583,
+      "R": 782.4001894032399,
+      "jerk_weight": 225.67266055722013,
+      "horizon": 14,
+      "max_iterations": 112
+    },
+    "metrics": {
+      "total_cost": 523.5,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 85.48304677009583
+    },
+    "strategy": "bayesian",
+    "timestamp": 1768573633.5940738
+  },
+  {
+    "trial": 41,
+    "attempt": 42,
+    "params": {
+      "Q": 567.1316617036081,
+      "R": 812.0331872070184,
+      "jerk_weight": 228.90912220903377,
+      "horizon": 13,
+      "max_iterations": 104
+    },
+    "metrics": {
+      "total_cost": 582.4,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 71.73910093307495
+    },
+    "strategy": "bayesian",
+    "timestamp": 1768573705.3406281
+  },
+  {
+    "trial": 42,
+    "attempt": 43,
+    "params": {
+      "Q": 539.1639265024864,
+      "R": 822.1027722702197,
+      "jerk_weight": 198.5446863150879,
+      "horizon": 15,
+      "max_iterations": 96
+    },
+    "metrics": {
+      "total_cost": 510.4,
+      "lataccel_cost": 0.0,
+      "jerk_cost": 0.0,
+      "avg_steering": 0.0,
+      "max_steering": 0.0,
+      "optimization_failures": 0,
+      "runtime_seconds": 103.96905398368835
+    },
+    "strategy": "bayesian",
+    "timestamp": 1768574920.7944832
+  }
+]

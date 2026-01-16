@@ -25,7 +25,7 @@ We'll be using a synthetic dataset based on the [comma-steering-control](https:/
 pip install -r requirements.txt
 
 # test this works
-python tinyphysics.py --model_path ./models/tinyphysics.onnx --data_path ./data/00000.csv --debug --controller pid
+python tinyphysics.py --model_path ./models/tinyphysics.onnx --data_path ./data/00000.csv --debug --controller mpc
 ```
 
 There are some other scripts to help you get aggregate metrics:
@@ -58,7 +58,7 @@ Run the following command, then submit `report.html` and your code to [this form
 Competitive scores (`total_cost<100`) will be added to the leaderboard
 
 ```
-python eval.py --model_path ./models/tinyphysics.onnx --data_path ./data --num_segs 5000 --test_controller <insert your controller name> --baseline_controller pid
+python eval.py --model_path ./models/tinyphysics.onnx --data_path ./data --num_segs 5000 --test_controller zero --baseline_controller pid
 ```
 
 ## Changelog
